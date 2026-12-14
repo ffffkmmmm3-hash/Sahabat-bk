@@ -1,0 +1,11 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "SahabatBk",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "SahabatBk",
+  "start_url": "/",
+  "theme_color": "#ffffff"
+}
